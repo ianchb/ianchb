@@ -21,6 +21,11 @@ Here are some ideas to get you started:
 
 ---
 
+## [#StayWithChinaSCC](https://www.staywithchinascc.org/?lang=en)
+As an ASC26 participant and a former member of an SCC team—though I did not sign the aforementioned open letter for various reasons—I do not endorse certain recent actions taken by the ISC High Performance Organizing Committee and the HPC-AI Advisory Council. You can find further details via the link above.
+
+---
+
 ## 🧑‍🎓 About Me
 
 - 🎓 Undergraduate in **Electronic Information Engineering**  
